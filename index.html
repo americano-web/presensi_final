@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Presensi Karyawan Multi Zona</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/4d65d4e9a3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div class="blob one"></div>
+<div class="blob two"></div>
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-fingerprint"></i>
+<span>PresencePro</span>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#fitur">Fitur</a>
+<a href="#alur">Alur</a>
+<a href="#keunggulan">Keunggulan</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-left">
+
+<p class="tag">
+SMART HR SYSTEM
+</p>
+
+<h1>
+Sistem Presensi Karyawan
+<span>Multi-Zona Waktu</span>
+</h1>
+
+<p class="desc">
+
+Sistem Presensi Karyawan dengan fitur Multi-Zona Waktu merupakan solusi modern
+untuk perusahaan yang memiliki kantor cabang di berbagai wilayah Indonesia
+(WIB, WITA dan WIT).
+
+Sistem ini mampu mencatat waktu masuk dan pulang secara otomatis sesuai zona
+waktu masing-masing lokasi sehingga data kehadiran menjadi lebih akurat,
+terpusat dan mudah dipantau oleh HRD.
+
+</p>
+
+<div class="button-group">
+<button id="learnBtn">
+Pelajari Sistem
+</button>
+
+<button class="outline">
+Demo
+</button>
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="time-dashboard">
+
+    <h3>Zona Waktu Indonesia</h3>
+
+    <div class="earth">
+        <div class="glow"></div>
+        🌍
+    </div>
+
+    <div class="clocks">
+
+        <div class="clock-card">
+            <div class="analog analog-wib">
+                <div class="hand hour" id="hour-wib"></div>
+                <div class="hand minute" id="minute-wib"></div>
+                <div class="hand second" id="second-wib"></div>
+                <div class="center"></div>
+            </div>
+
+            <h4>WIB</h4>
+            <p id="digital-wib">00:00:00</p>
+        </div>
+
+        <div class="clock-card">
+            <div class="analog analog-wita">
+                <div class="hand hour" id="hour-wita"></div>
+                <div class="hand minute" id="minute-wita"></div>
+                <div class="hand second" id="second-wita"></div>
+                <div class="center"></div>
+            </div>
+
+            <h4>WITA</h4>
+            <p id="digital-wita">00:00:00</p>
+        </div>
+
+        <div class="clock-card">
+            <div class="analog analog-wit">
+                <div class="hand hour" id="hour-wit"></div>
+                <div class="hand minute" id="minute-wit"></div>
+                <div class="hand second" id="second-wit"></div>
+                <div class="center"></div>
+            </div>
+
+            <h4>WIT</h4>
+            <p id="digital-wit">00:00:00</p>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+</section>
+
+
+<section id="fitur">
+
+<h2>Fitur Utama</h2>
+
+<div class="grid">
+
+<div class="box">
+<i class="fa-solid fa-clock"></i>
+<h3>Multi Zona Waktu</h3>
+<p>
+Mendeteksi waktu otomatis berdasarkan lokasi kantor
+(WIB, WITA dan WIT).
+</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-building"></i>
+<h3>Multi Cabang</h3>
+<p>
+Seluruh cabang perusahaan dapat menggunakan satu sistem
+presensi terpusat.
+</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-user-check"></i>
+<h3>Presensi Real-Time</h3>
+<p>
+Data masuk dan pulang langsung tersimpan ke database sehingga
+HR dapat memantau secara langsung.
+</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-chart-column"></i>
+<h3>Laporan Otomatis</h3>
+<p>
+Laporan harian, mingguan dan bulanan dapat dihasilkan
+secara otomatis.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="alur">
+
+<h2>Alur Sistem</h2>
+
+<div class="timeline">
+
+<div class="step">
+1
+<h3>Karyawan Login</h3>
+<p>Karyawan membuka aplikasi.</p>
+</div>
+
+<div class="step">
+2
+<h3>Deteksi Lokasi</h3>
+<p>Sistem mengenali cabang dan zona waktu.</p>
+</div>
+
+<div class="step">
+3
+<h3>Presensi Masuk</h3>
+<p>Jam masuk tersimpan sesuai zona.</p>
+</div>
+
+<div class="step">
+4
+<h3>Presensi Pulang</h3>
+<p>Jam pulang otomatis mengikuti lokasi kantor.</p>
+</div>
+
+<div class="step">
+5
+<h3>Laporan HR</h3>
+<p>Semua data masuk dashboard administrator.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="keunggulan">
+
+<h2>Mengapa Menggunakan Sistem Ini?</h2>
+
+<div class="reason">
+
+<div>
+✔ Mengurangi kesalahan pencatatan waktu.
+</div>
+
+<div>
+✔ Mendukung perusahaan dengan banyak cabang.
+</div>
+
+<div>
+✔ Mempermudah HRD dalam monitoring.
+</div>
+
+<div>
+✔ Data tersimpan secara real-time.
+</div>
+
+<div>
+✔ Dashboard modern dan mudah digunakan.
+</div>
+
+<div>
+✔ Cocok untuk perusahaan skala kecil hingga enterprise.
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="demo">
+<h2>Demo Sistem Presensi</h2>
+<div class="demo-wrap">
+<div class="demo-form">
+<input id="empName" placeholder="Nama Karyawan">
+<select id="branch">
+<option value="WIB">Jakarta (WIB)</option>
+<option value="WITA">Makassar (WITA)</option>
+<option value="WIT">Jayapura (WIT)</option>
+</select>
+<div class="info">Zona: <span id="zoneText">WIB</span></div>
+<div class="info">Jam: <span id="liveClock">00:00:00</span></div>
+<div class="btns">
+<button id="checkIn">Presensi Masuk</button>
+<button id="checkOut" class="outline">Presensi Pulang</button>
+</div>
+<div id="statusBox" class="status-box">Belum Presensi</div>
+</div>
+<div class="history">
+<h3>Riwayat Presensi</h3>
+<table>
+<thead><tr><th>Nama</th><th>Cabang</th><th>Zona</th><th>Masuk</th><th>Pulang</th><th>Status</th></tr></thead>
+<tbody id="historyBody"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<footer>
+
+<p>
+© 2026 PresencePro | Sistem Presensi Karyawan Multi Zona Waktu
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
